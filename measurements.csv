@@ -1,0 +1,9 @@
+scenario,run,warmup,logical_reads,cpu_ms_reported,elapsed_ms,result_rows,physical_reads,scan_count
+baseline_clustered_index_hint,1,True,8835,111,185,3828,0,5
+baseline_clustered_index_hint,2,False,8835,110,227,3828,0,5
+baseline_clustered_index_hint,3,False,8835,47,129,3828,0,5
+baseline_clustered_index_hint,4,False,8835,110,112,3828,0,5
+optimized,1,True,23,0,72,3828,0,1
+optimized,2,False,23,0,81,3828,0,1
+optimized,3,False,23,0,79,3828,0,1
+optimized,4,False,23,0,68,3828,0,1
