@@ -1,0 +1,5 @@
+Validation	Differences
+Before - After	0
+After - Before	0
+
+Reported by benchmark operator on 2026-12-05. Both queries returned 3,828 grouped rows.
