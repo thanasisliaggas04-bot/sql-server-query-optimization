@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480">
+<rect width="1000" height="480" rx="18" fill="#101d30"/>
+<g font-family="Arial, sans-serif">
+<text x="48" y="46" font-size="16" letter-spacing="2" fill="#93c5fd">SQL SERVER PERFORMANCE CASE STUDY</text>
+<text x="48" y="100" font-size="39" font-weight="bold" fill="#fff">SQL Server Query Optimization</text>
+<text x="48" y="137" font-size="21" fill="#b4c5dc">ERP sales reporting | 1 million synthetic transactions</text>
+<path d="M48 162H952" stroke="#41526b"/>
+<text x="48" y="237" font-size="69" font-weight="bold" fill="#86efac">99.74%</text>
+<text x="370" y="210" font-size="23" fill="#fff">Reduction in logical reads</text>
+<text x="370" y="244" font-size="29" font-weight="bold" fill="#fff">8,835 to 23</text>
+<rect x="48" y="280" width="435" height="120" rx="10" fill="#1d2c41" stroke="#41526b"/>
+<rect x="505" y="280" width="447" height="120" rx="10" fill="#1d2c41" stroke="#41526b"/>
+<text x="70" y="320" font-size="17" fill="#b4c5dc">MEDIAN ELAPSED TIME</text>
+<text x="70" y="366" font-size="32" font-weight="bold" fill="#86efac">129 to 79 ms (-38.76%)</text>
+<text x="527" y="320" font-size="17" fill="#b4c5dc">RESULT VALIDATION</text>
+<text x="527" y="366" font-size="32" font-weight="bold" fill="#86efac">0 differences</text>
+<text x="48" y="445" font-size="16" fill="#b4c5dc">3 measured runs per version | warm cache | 3,828 grouped rows | synthetic workload</text>
+</g></svg>
